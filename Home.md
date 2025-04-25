@@ -18,7 +18,7 @@ You will have to:
 - Initials -> Waheedullah Khan -> `wk`
 - Issue Number -> The issue you will work on in this branch
 - yyyymmdd -> Date of branch creation
-- name -> How would you name those changes in few words?
+- description -> How would you describe those changes in few words?
 
 Examples:
 - `wk_1_20250314_new_page`
