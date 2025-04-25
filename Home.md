@@ -14,7 +14,7 @@ You will have to:
 
 ## Branch Naming
 
-`initials_issuenumber_yyyymmdd_name`
+`initials_issuenumber_yyyymmdd_description`
 - Initials -> Waheedullah Khan -> `wk`
 - Issue Number -> The issue you will work on in this branch
 - yyyymmdd -> Date of branch creation
